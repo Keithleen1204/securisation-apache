@@ -1,0 +1,10 @@
+- Nikto v2.6.1/
++ Target Host: localhost
++ Target Port: 443
++ SSL Info:           Subject:  /CN=localhost
+                      CN:       localhost
+                      Ciphers:  TLS_AES_256_GCM_SHA384
+                      Issuer:   /CN=localhost
++ OPTIONS OPTIONS: Allowed HTTP Methods: HEAD, GET, POST, OPTIONS .
++ GET /: Suggested security header missing: permissions-policy. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Permissions-Policy: 
++ GET /server-status: The mod_status module reveals Apache information. See: https://httpd.apache.org/docs/2.4/mod/mod_status.html: 
